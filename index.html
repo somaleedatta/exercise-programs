@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f7f3">
+<title>My Exercise Programs</title>
+<style>
+:root{color-scheme:light;--ink:#243943;--muted:#66777d;--teal:#397d84;--bg:#f8f7f3;--line:#dbe4e5}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);margin:0;min-height:100vh}
+main{max-width:720px;margin:0 auto;padding:clamp(32px,7vw,70px) 20px}
+h1{font-size:clamp(30px,5vw,40px);letter-spacing:-.04em;line-height:1.13;margin:0 0 10px}
+p{color:var(--muted);line-height:1.6;margin:0 0 30px}
+.programs{display:grid;gap:14px}
+.program{display:flex;align-items:center;justify-content:space-between;gap:18px;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 23px;box-shadow:0 3px 12px #152d3808;transition:border-color .15s,background .15s}
+.program:hover,.program:focus-visible{border-color:var(--teal);background:#eef6f5}
+.name{display:block;font-size:19px;font-weight:650;line-height:1.35;overflow-wrap:anywhere}
+.filename{display:block;color:var(--muted);font-size:12px;margin-top:5px;overflow-wrap:anywhere}
+.arrow{font-size:24px;font-weight:500;color:var(--teal)}
+.status{font-size:14px;padding:18px 0}
+footer{font-size:12px;color:var(--muted);margin-top:34px}
+</style>
+</head>
+<body>
+<main>
+<h1>My Exercise Programs</h1>
+<p>Select a program to begin.</p>
+<div class="programs" id="programs" aria-live="polite"><div class="status">Loading exercise programs…</div></div>
+<footer>Exercise programs are stored in the exercise-programs GitHub repository.</footer>
+</main>
+<script>
+// Fetches filenames from the public repository; new .html programs appear automatically.
+const owner='somaleedatta', repo='exercise-programs';
+const container=document.getElementById('programs');
+function niceName(filename){
+ const stem=filename.replace(/\.html?$/i,'').replace(/[_-]+/g,' ');
+ const overrides=[[/lower body steady state/i,'Lower Body — Steady State'],[/physical therapy|pt illustrated/i,'Physical Therapy'],[/vestibular/i,'Vestibular Therapy'],[/booty/i,'Booty Program']];
+ for(const [rx,name] of overrides) if(rx.test(stem)) return name;
+ return stem.replace(/\b\w/g,m=>m.toUpperCase());
+}
+function createLink(filename){
+ const a=document.createElement('a');a.className='program';
+ a.href=encodeURIComponent(filename);
+ const left=document.createElement('span');
+ const title=document.createElement('span');title.className='name';title.textContent=niceName(filename);
+ const file=document.createElement('span');file.className='filename';file.textContent=filename;
+ left.append(title,file);
+ const arrow=document.createElement('span');arrow.className='arrow';arrow.setAttribute('aria-hidden','true');arrow.textContent='→';
+ a.append(left,arrow);return a;
+}
+fetch(`https://api.github.com/repos/${owner}/${repo}/contents/`,{headers:{'Accept':'application/vnd.github+json'}})
+ .then(async response=>{if(!response.ok)throw Error(`GitHub returned ${response.status}`);return response.json()})
+ .then(files=>{
+  const pages=files.filter(x=>x.type==='file' && /\.html?$/i.test(x.name) && x.name.toLowerCase()!=='index.html')
+   .map(x=>x.name).sort((a,b)=>niceName(a).localeCompare(niceName(b)));
+  container.replaceChildren();
+  if(!pages.length){container.innerHTML='<div class="status">No exercise HTML files found at the repository root.</div>';return;}
+  pages.forEach(file=>container.append(createLink(file)));
+ })
+ .catch(()=>{
+  container.replaceChildren();
+  const msg=document.createElement('div');msg.className='status';
+  msg.textContent='Unable to load the program list from GitHub right now. You can still open a known page directly:';
+  container.append(msg,createLink('lower_body_steady_state.html'));
+ });
+</script>
+</body>
+</html>
