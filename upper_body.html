@@ -1,0 +1,121 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Upper Body · Three programs</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:680px;background:#f4f7f6;color:#173b49;font:16px/1.45 system-ui}header,main{padding:12px 14px}h1{margin:0;font-size:28px;letter-spacing:-1px}p{margin:5px 0}nav,.tabs{display:flex;gap:5px}nav{position:sticky;top:0;padding:6px 10px;background:#f4f7f6;z-index:2}button{cursor:pointer;min-height:44px;flex:1;border:1px solid #ccdada;border-radius:10px;background:white;color:#153e54;font:bold 14px system-ui}nav button:first-child{flex:1.55}button[aria-pressed=true]{background:#153e54;color:white}section{--c:#256747;--t:#e1f3e8;margin:22px 0;scroll-margin-top:65px}section:nth-of-type(2){--c:#245d94;--t:#e1eefc}section:nth-of-type(3){--c:#984411;--t:#fcebdc}section:nth-of-type(4){--c:#695182;--t:#eee8fa}h2{font-size:19px;margin:0;color:var(--c)}h3{margin:0;font-size:17px}article{background:white;border:1px solid #dae3e3;margin:10px 0;border-radius:16px;padding:13px}b{display:inline-block;color:var(--c);background:var(--t);border-radius:7px;padding:3px 8px;font-size:14px;margin:5px 0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:5px}.pair div{font-size:15px}small{color:var(--c);font-weight:700;display:block}svg{display:block;width:100%;height:108px;color:var(--c)}details{font-size:14px;padding:8px 0}summary{cursor:pointer;font-weight:bold}.tabs{margin-top:10px}article p{font-size:14px;margin-top:10px;color:#46616a}
+</style>
+<header><h1>Upper body</h1>Choose one program. Try one round per circuit first.
+<details><summary>Before you start</summary>Move within a comfortable range. Stop a movement if it causes pain, increases tingling or sends symptoms down your arm. Follow your therapist’s guidance for head movements. Pause if you feel unsteady. Rest between sets. Increase one variable at a time after comfortable sessions.</details></header>
+<nav><button>No equipment</button><button>Bands</button><button>Weights</button></nav><main></main>
+<script>
+const data=`
+neck|Head turns and small nods|4–6 each|Sit or stand tall, eyes level.|Turn right, return, then left. Finish with small yes nods.|Keep the turns and nods separate.|stand turn
+sweep|Standing arm sweeps|8–10/side|Soften knees and relax arms.|Turn, sweeping one arm behind you and the other across your chest.|Let your head and hips follow. Reverse smoothly.|stand twist
+side|Lateral overhead reach|6–8/side|Stand tall, one arm raised.|Reach up and over to the opposite side.|Keep your chest facing forward. Alternate sides.|up side
+open|Standing chest opener|8–10|Bring bent forearms together in front.|Open elbows into a cactus shape and lift your breastbone.|Gently round your upper back as you return.|close cactus
+iso|Neck isometrics|5 sec × 2/direction|Place a palm lightly against your forehead.|Press gently into your hand without moving your head.|Repeat at the back and each temple. Keep breathing.|fore temple
+wy|Standing W to Y|8–10|Bend elbows into a W, palms forward.|Reach diagonally up into a Y and return.|Let your shoulder blades move. Keep ribs over hips.|w y
+angel|Standing snow angels|8–10|Stand with palms forward, arms down.|Sweep both arms wide and up, then reverse.|Use a comfortable arc without leaning back.|stand y
+fly|Hip-hinged reverse fly|8–10|Hinge as for a Romanian deadlift. Let arms hang.|Open arms out into a T. Lower slowly.|Keep elbows soft and neck in line with spine.|hang fly
+swim|Hip-hinged swimmers|8–10|Hinge and reach forward into a Y.|Sweep wide through a T toward your hips.|Lower arms and reset between sweeps.|hy back
+er|Self-resisted external rotation|5 sec × 5/side|Bend one elbow by your ribs. Place the other palm outside that forearm.|Press outward gently while your palm keeps the arm still.|Use the forearm above the wrist. Keep your grip relaxed.|resist resist
+knee|Cross-body knee drive|8–10/side|Stand tall, hands near chest.|Raise one knee and turn the opposite shoulder toward it.|Return upright. Alternate without forcing contact.|close knee
+punch|Alternating punches|30–45 sec|Relax hands near chest.|Extend one arm with a small torso turn.|Let the shoulder blade glide forward. Alternate smoothly.|close punch
+gm|Good morning with overhead reach|8–10|Stand with knees soft, arms down.|Hinge and reach both arms in line with your torso.|Drive hips forward to stand as you lower arms.|stand hy
+chop|Standing wood chops|8–10/side|Bring hands together by one shoulder.|Sweep diagonally toward the opposite hip.|Turn through hips and trunk. Reverse, then switch sides.|high low
+pick|Alternating overhead reaches|30–45 sec|Stand tall with arms relaxed.|Reach up as if picking fruit, then alternate.|Keep your ribs down. Allow a slight turn.|stand up
+alt|Hinged alternating reach|8–10 total|Hinge with arms hanging.|Reach one arm forward, the other back. Switch.|Hold a shallow hinge and keep hips level.|hang alt
+snow|Supine snow angels|8–10|Lie face up, knees bent and arms alongside you.|Sweep arms wide toward overhead, then return.|Let your hands float if needed. Keep ribs relaxed.|down overhead
+bug|Dead bug|6–8/side|Lie on your back, arms up, hips and knees bent.|Reach one arm overhead and extend the opposite leg.|Keep pelvis steady. Shorten the reach as needed.|bug extend
+prone|Prone W raises|8–10|Lie face down, forehead on a towel. Arms in a W.|Lift elbows and hands slightly together.|Keep your forehead supported. Lower slowly.|prone lift
+paddle|Prone swimming|6–8/side|Lie face down, arms reaching forward.|Lift one arm and the opposite leg a little.|Lower and switch. Keep your neck long.|flat paddle
+roll|Thoracic foam rolling|1–2 min · optional roller|Place roller under upper back. Support head with hands.|Gently extend over roller as taught in PT.|Reposition along the upper back. Skip without a roller.|roll arch
+pull|Band pull-apart|8–10 · flat band|Hold a light band out front at chest height.|Separate hands into a T. Return slowly.|Keep elbows soft and shoulders relaxed.|front t
+rot|Torso rotation with tension|6–8/side · flat band|Hold band in front with slight outward tension.|Turn chest and arms together, then return.|Keep the distance between your hands steady.|front rotate
+ber|External rotation with retraction|8–12 · flat band|Bend elbows by your sides, palms up.|Rotate forearms apart, gently drawing blades together.|Follow your PT range and return slowly.|in out
+sword|Standing sword|8–10/side · flat band|Start with working hand at opposite hip.|Draw diagonally up and out as taught in PT.|Keep the anchor hand low. Reverse under control.|cross sword
+loop|Mini-loop W to Y|8–10 · mini loop|Loop around forearms, elbows bent into W.|Maintain gentle outward tension as you reach into a Y.|Choose a light loop. Lower slowly.|w y
+reach|Forward reach · trial|8–12 · mini loop|Loop around forearms. Begin near chest.|Reach forward, then let shoulder blades glide around ribs.|Keep forearms parallel. The loop resists inward drift.|close front
+row|Hip-hinged row|10–12 · long flat band|Stand on middle of band. Hinge with ends in hands.|Draw elbows toward hips. Lower slowly.|Short band option — stand on one end with one foot and row with the same-side hand, if length allows.|hang row
+seat|Seated row · trial|10–12 · long flat band|Sit tall with knees soft and band secure around both shoe midfeet.|Pull ends toward lower ribs. Release slowly.|Use only if secure and long enough. Skip if it slides toward toes.|seat seated
+press|Standing chest press|8–12 · long flat band|Run band across mid-back under arms. Hold ends at chest.|Press forward, then return slowly.|If too short, press palms together gently as you reach forward without the band.|close front
+diag|Single-arm diagonal pull|8–10/side · flat band|Hold one end high and slightly forward. Other hand starts nearby.|Draw working hand diagonally toward its hip.|Keep anchor steady and away from face. Switch sides.|high sword
+extra|Rotating pull-apart|6–8/side · optional flat band|Hold band at chest height.|Turn while opening one arm to the side.|Skip if shoulders are tired from earlier pulls.|front rotate
+wave|Standing spinal wave|6–8|Soften knees, tuck pelvis slightly and gently round upper back.|Unroll to tall and lift breastbone slightly.|Move smoothly without throwing your head back.|round stand
+twist|Standing Pilates spine twist|6–8/side|Extend arms out to sides, palms down.|Turn ribs and arms together. Return and alternate.|Keep hips fairly quiet. Lower arms if needed.|t twist
+scap|Scaption raises|8–12 · 1–3 lb each|Arms by sides, thumbs forward.|Raise arms about 30° forward of a T, thumbs up.|Stop at shoulder height or lower. Lower slowly.|stand t
+yraise|Hip-hinged Y raises|6–10 · 1–3 lb each|Hinge with weights hanging down.|Raise arms diagonally into a Y in line with torso.|Start unloaded if needed. Keep neck long.|hang hy
+one|Staggered single-arm row|8–12/side · 10+ lb if comfortable|Stagger feet, hinge and hold weight opposite front foot.|Pull elbow toward hip. Lower slowly.|Keep ribs facing down. Switch stance with sides.|hang row
+curl|Hammer curl to press|6–10 · 5–10 lb each|Palms inward. Curl weights to shoulders.|Press upward with elbows slightly forward.|Lower to shoulders, then sides. Choose weight for the press.|curl press
+march|Suitcase march|30–45 sec/side · 10+ lb if comfortable|Hold one weight at your side, feet under hips.|March in place with small alternating steps.|Stay tall. Switch hands halfway through the full set.|stand march
+floor|Dumbbell floor press|8–12 · 10+ lb each if comfortable|Lie on back, knees bent. Upper arms on mat angled slightly away from ribs.|Press weights above chest, wrists over elbows.|Lower gently until upper arms touch down. Start lighter if new.|floor raised`
+const moves={}
+for(let line of data.trim().split('\n')){let [id,...a]=line.split('|');moves[id]=a}
+function diagram(q,id,weighted){
+let paths=[],hands=[],head=[70,19],torso=[70,35,70,75],legs=[[70,75,60,98,57,123],[70,75,80,98,83,123]],arms
+let poses={stand:[49,57,46,79],w:[44,53,35,28],y:[39,23,21,6],t:[37,36,15,36],cactus:[35,36,35,13],close:[61,54,66,30],front:[49,41,51,32],in:[55,56,66,57],out:[55,56,32,55],twist:[44,39,22,34,74,42,52,43],rotate:[50,44,28,37,77,42,56,36],up:[52,22,57,4,91,56,95,78],high:[40,43,40,26,66,41,43,27],low:[73,53,96,71,99,54,98,72],fore:[43,37,63,18,92,55,92,77],temple:[40,35,60,19,92,55,92,77],resist:[52,55,46,52,79,59,42,54],cross:[50,55,44,72,78,55,47,67],sword:[51,54,46,72,99,24,116,7],punch:[42,37,18,35,92,56,72,39],curl:[53,57,48,32],press:[48,25,47,6]}
+let a=poses[q]||poses.stand
+if((id=='reach'||id=='press'||id=='rot'||id=='pull'||id=='extra')&&(q=='close'||q=='front'))a=q=='close'?[46,53,52,39,94,53,88,39]:[46,37,37,38,94,37,103,38]
+if(q=='side'){torso=[84,36,70,75];head=[90,21];a=[75,12,99,6,105,59,106,80]}
+if(q=='knee'||q=='march'){legs[1]=[70,75,98,72,94,97];if(q=='knee')a=poses.close}
+if(q=='round'){head=[53,33];torso=[61,45,70,75];a=[39,53,30,74]}
+let [x,h]=torso
+arms=[[x-12,h,...a.slice(0,4)],[x+12,h,...(a.length>4?a.slice(4):[140-a[0],a[1],140-a[2],a[3]])]]
+paths.push([x-12,h,x+12,h])
+if('hang fly hy back alt row'.split(' ').includes(q)){
+head=[35,30];torso=[49,42,82,76];legs=[[82,76,66,97,73,123],[82,76,81,98,86,123]];paths=[[39,47,59,37]]
+arms={hang:[[39,47,39,69,39,91],[59,37,59,59,59,81]],fly:[[39,47,24,59,9,71],[59,37,78,25,97,13]],hy:[[39,47,22,36,5,24],[59,37,55,19,51,3]],back:[[39,47,52,66,66,83],[59,37,78,48,96,59]],row:[[39,47,65,60,50,73],[59,37,85,50,70,63]]}[q]
+if(q=='alt')arms=[[39,47,22,33,6,20],[59,37,78,48,96,59]]
+if(id=='one'){arms=arms.slice(0,1);legs[1]=[82,76,94,99,110,123]}
+}
+if(q=='seat'||q=='seated'){head=[36,35];torso=[36,50,36,93];paths=[];legs=[[36,93,75,86,115,97,118,85]];arms=[q=='seat'?[36,50,56,58,78,65]:[36,50,22,74,47,72]]}
+if(['down','overhead','bug','extend','prone','lift','flat','paddle','roll','arch','floor','raised'].includes(q)){
+head=[30,83];torso=[46,85,84,85];legs=[[84,85,105,59,126,89]];paths=[];arms=[[46,85,65,85,84,85]]
+if(q=='overhead'||q=='down'){head=[70,29];torso=[70,45,70,80];legs=[[70,80,61,98,60,113],[70,80,79,98,80,113]];paths=[[58,45,82,45]];arms=q=='down'?[[58,45,51,66,50,87],[82,45,89,66,90,87]]:[[58,45,39,29,45,8],[82,45,101,29,95,8]]}
+if(q=='bug'||q=='extend'){legs=[[84,85,84,54,118,54]];arms=[[46,85,46,63,46,41]];if(q=='extend'){legs.push([84,85,109,79,135,73]);arms.push([46,85,25,74,5,65])}}
+if(q=='prone'||q=='lift'){head=[70,31];torso=[70,47,70,85];legs=[[70,85,62,125],[70,85,78,125]];paths=[[56,47,84,47]];arms=[[56,47,37,63,27,39],[84,47,103,63,113,39]];if(q=='lift')paths.push([20,60,20,37,15,43],[120,60,120,37,125,43])}
+if(q=='flat'||q=='paddle'){legs=[[84,85,134,85]];arms=[[46,85,5,85]];if(q=='paddle'){legs.push([84,85,133,70]);arms.push([46,85,6,65])}}
+if(q=='roll'||q=='arch'){head=[32,q=='roll'?51:70];torso=[46,head[1]+4,84,85];arms=[[46,head[1]+4,49,head[1]-17,26,head[1]-4]]}
+if(q=='floor'||q=='raised')arms=[q=='floor'?[46,85,68,85,68,61]:[46,85,46,63,46,41]]
+}
+const line=(p,c='currentColor',w=6)=>'<polyline points="'+p.join(' ')+'" stroke="'+c+'" stroke-width="'+w+'"/>'
+const dot=(p,r,c)=>'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="'+r+'" fill="'+c+'"/>'
+let g=''
+if(id=='reach'||id=='press'){arms=q=='close'?[[x,h,x+3,57,x-15,37]]:[[x,h,44,36,14,36]];paths=[]}
+if(q=='roll'||q=='arch')g+=dot([58,86],12,'#82a9aa')
+for(let p of [...legs,...paths,...arms])g+=line(p)
+g+=line(torso,'#19435a',12)+dot(head,10,'#b97450')
+if(q=='turn'||q=='neck')g+=dot([head[0]-9,head[1]],3,'#794125')
+hands=arms.map(a=>a.slice(-2))
+if(id=='reach')g+=dot(hands[0],5,'#b54379')
+if('pull rot ber sword loop diag extra'.split(' ').includes(id))g+=line(hands.flat(),'#b54379',3)
+if(id=='seat')g+=line([...hands[0],115,93],'#b54379',3)
+if(id=='row')hands.forEach((p,i)=>g+=line([...p,legs[i][4],123],'#b54379',3))
+if(id=='press')hands.forEach(p=>g+=line([...p,80,48],'#b54379',3))
+for(let [i,p] of hands.entries()){g+=dot(p,3,'#b97450');if(weighted&&(id!='march'||!i))g+=line([p[0]-5,p[1],p[0]+5,p[1]],'#253642',8)}
+return '<svg aria-hidden="true" viewBox="0 -4 140 136" stroke-linecap="round" stroke-linejoin="round" fill="none">'+g+'</svg>'
+}
+const plans=[
+[['Active mobility','neck sweep side open'],['Neck and shoulder stability','iso wy fly er','iso angel swim er'],['Integrated strength','knee punch gm','chop pick alt'],['Optional floor','snow bug prone paddle roll']],
+[['Mobility and activation','neck side pull rot'],['Shoulder stability','ber sword loop reach'],['Functional strength','row press diag extra','press diag extra seat']],
+[['Dynamic mobility','neck wave twist wy'],['Shoulder conditioning','fly yraise scap'],['Compound strength','one curl march floor']]]
+const info=['About 15 min plus optional floor work. Mix A and B independently. Use a comfortable arc for swimmers.','Allow 15–20 min including band changes. Inspect bands for tears. Choose light tension and enough length for the whole movement. Keep bands away from your face.','Allow 15–20 min. Keep circuit 02 easy before pressing. Loads are suggestions. Use a comfortable grip and start lighter as needed. For extra rounds, finish standing work before all floor presses.']
+function card(id,k,j){
+let [name,dose,start,end,cue,poses]=moves[id]
+if(id=='fly'&&k==2)dose='8–12 · 1–3 lb each'
+return '<article><h3>'+name+'</h3><b>'+dose+'</b><div class=pair>'+poses.split(' ').map((p,i)=>'<div>'+diagram(p,id,k==2&&j>0)+'<small>'+(i?'Finish':'Start')+'</small>'+(i?end:start)+'</div>').join('')+'</div><p>'+cue+'</p></article>'
+}
+let main=document.querySelector('main'),nav=[...document.querySelectorAll('nav button')],choices=[[0,0,0,0],[0,0,0],[0,0,0]]
+function show(k){
+nav.forEach((b,i)=>b.setAttribute('aria-pressed',i==k))
+main.innerHTML='<p>'+info[k]+'</p>'
+plans[k].forEach(([name,a,b],j)=>{
+let s=document.createElement('section')
+main.append(s)
+s.innerHTML='<h2>0'+(j+1)+' · '+name+'</h2><p>'+(!j||j==3?'1 round':'1–2 rounds')+'</p>'+(b?'<div class=tabs><button>'+(k?'Hinged row':'Option A')+'</button><button>'+(k?'Seated row':'Option B')+'</button></div>':'')+'<div class=cards></div>'
+let buttons=[...s.querySelectorAll('button')]
+function select(i){choices[k][j]=i;buttons.forEach((e,n)=>e.setAttribute('aria-pressed',i==n));s.lastElementChild.innerHTML=(i?b:a).split(' ').map(id=>card(id,k,j)).join('')}
+buttons.forEach((e,i)=>e.onclick=()=>select(i));select(choices[k][j])
+})
+}
+nav.forEach((b,k)=>b.onclick=()=>{show(k);scrollTo(0,document.querySelector('header').offsetHeight)})
+show(0)
+</script></html>
